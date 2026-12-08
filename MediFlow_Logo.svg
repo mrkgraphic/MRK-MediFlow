@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">MediFlow – Smart Pharmacy Management</title>
+  <desc id="desc">A dark green medical M emblem with a medical cross, capsule, tablets, leaves, rising green bars, a gold rupee symbol and upward arrow, above the MediFlow wordmark and Smart Pharmacy Management tagline.</desc>
+  <defs>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#063d2c"/>
+      <stop offset=".48" stop-color="#087c49"/>
+      <stop offset="1" stop-color="#38bd32"/>
+    </linearGradient>
+    <linearGradient id="greenLight" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#5be04c"/>
+      <stop offset="1" stop-color="#087c43"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe68b"/>
+      <stop offset=".45" stop-color="#e9a900"/>
+      <stop offset="1" stop-color="#b87800"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#dce5e7"/>
+      <stop offset="1" stop-color="#9eafb3"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="9"/>
+      <feOffset dy="7"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Transparent background: suitable for use on light surfaces -->
+  <g transform="translate(0,-5)" filter="url(#softShadow)">
+    <!-- Circular growth arc -->
+    <path d="M420 565 C305 420 337 205 525 105 C690 17 910 36 1082 151"
+          fill="none" stroke="url(#green)" stroke-width="24" stroke-linecap="round"/>
+    <path d="M420 565 C385 511 362 448 357 382"
+          fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>
+    <path d="M1080 151 C1036 112 985 82 930 66"
+          fill="none" stroke="#55c83e" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- Main M monogram -->
+    <path d="M525 545 L525 206 Q525 174 558 174 L585 174 Q613 174 634 198 L800 392 L965 198 Q986 174 1015 174 L1044 174 Q1077 174 1077 207 L1077 545 L969 545 L969 343 L833 506 Q817 525 800 525 Q782 525 766 506 L632 343 L632 545 Z"
+          fill="url(#green)"/>
+
+    <!-- Medical cross -->
+    <rect x="577" y="230" width="42" height="124" rx="7" fill="#fff"/>
+    <rect x="536" y="271" width="124" height="42" rx="7" fill="#fff"/>
+
+    <!-- Growth bars -->
+    <path d="M905 500 V375 H963 V500 Z" fill="#138b43"/>
+    <path d="M979 500 V318 H1037 V500 Z" fill="#26a92e"/>
+    <path d="M1053 500 V265 H1111 V500 Z" fill="url(#greenLight)"/>
+
+    <!-- Rupee symbol -->
+    <text x="1115" y="246" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="700" fill="url(#gold)">₹</text>
+
+    <!-- Leaves -->
+    <path d="M455 500 C378 474 358 409 374 360 C438 369 478 413 455 500 Z" fill="url(#greenLight)"/>
+    <path d="M457 493 C431 445 411 410 384 379" fill="none" stroke="#d7f5c6" stroke-width="5" stroke-linecap="round"/>
+    <path d="M488 527 C432 532 401 505 391 468 C446 455 480 479 488 527 Z" fill="#0b8d43"/>
+    <path d="M477 520 L413 480" fill="none" stroke="#c8efb7" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Capsule -->
+    <g transform="translate(585 462) rotate(-43)">
+      <rect x="-52" y="-105" width="104" height="210" rx="52" fill="url(#silver)" stroke="#fff" stroke-width="8"/>
+      <path d="M-52 0 V-53 Q-52 -105 0 -105 Q52 -105 52 -53 V0 Z" fill="url(#greenLight)"/>
+      <path d="M-52 0 H52" stroke="#c8d5d8" stroke-width="7"/>
+      <path d="M-24 -72 Q-10 -91 12 -88" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+    </g>
+
+    <!-- Tablets -->
+    <g transform="translate(535 540) rotate(-22)">
+      <ellipse cx="0" cy="0" rx="55" ry="34" fill="url(#silver)" stroke="#fff" stroke-width="6"/>
+      <path d="M-52 0 H52" stroke="#71888d" stroke-width="5"/>
+    </g>
+    <ellipse cx="610" cy="570" rx="31" ry="21" fill="url(#silver)" stroke="#fff" stroke-width="5"/>
+
+    <!-- Upward gold growth swoosh -->
+    <path d="M470 604 C655 567 831 567 1000 512 C1100 479 1172 421 1228 333"
+          fill="none" stroke="url(#gold)" stroke-width="27" stroke-linecap="round"/>
+    <path d="M1194 354 L1238 315 L1248 377" fill="none" stroke="url(#gold)" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M470 604 C655 567 831 567 1000 512" fill="none" stroke="#fff0b8" stroke-width="4" opacity=".7"/>
+
+    <!-- Small sparkle accents -->
+    <g fill="#fff4bf" filter="url(#glow)">
+      <path d="M410 170 L419 192 L441 201 L419 210 L410 232 L401 210 L379 201 L401 192 Z"/>
+      <path d="M1157 465 L1164 482 L1181 489 L1164 496 L1157 513 L1150 496 L1133 489 L1150 482 Z"/>
+    </g>
+  </g>
+
+  <!-- Wordmark -->
+  <g text-anchor="middle">
+    <text x="800" y="830" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="700" letter-spacing="-7" fill="#06452f">Medi<tspan fill="#2eaa32">Flow</tspan></text>
+    <!-- Plus sign inside the 'o' area as a clear medical cue -->
+    <circle cx="1091" cy="779" r="28" fill="#148c42"/>
+    <path d="M1091 763 V795 M1075 779 H1107" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+    <!-- Gold underline swoosh -->
+    <path d="M670 866 C810 906 1002 906 1165 861" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>
+    <!-- ECG lines -->
+    <path d="M135 800 H205 L228 800 L246 768 L266 837 L288 785 L307 800 H365"
+          fill="none" stroke="#0b8247" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1235 800 H1293 L1311 800 L1331 768 L1351 837 L1372 785 L1391 800 H1465"
+          fill="none" stroke="#0b8247" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="800" y="970" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="500" letter-spacing="9" fill="#123b2b">SMART PHARMACY MANAGEMENT</text>
+    <path d="M245 953 H355 M1245 953 H1355" stroke="#174b32" stroke-width="3"/>
+  </g>
+</svg>

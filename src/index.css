@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-surface-subtle text-ink-900 antialiased;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  ::selection {
+    background-color: rgba(46, 170, 50, 0.22);
+  }
+}
+
+@layer components {
+  /* Scrollbars that match the brand */
+  .scroll-thin {
+    scrollbar-width: thin;
+    scrollbar-color: #c9dcd2 transparent;
+  }
+  .scroll-thin::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  .scroll-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scroll-thin::-webkit-scrollbar-thumb {
+    background-color: #c9dcd2;
+    border-radius: 9999px;
+  }
+  .scroll-thin::-webkit-scrollbar-thumb:hover {
+    background-color: #9fbfaf;
+  }
+
+  .focus-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-brand-300/70 focus:ring-offset-1 focus:ring-offset-white;
+  }
+
+  .card {
+    @apply rounded-xl border border-surface-border bg-surface shadow-card;
+  }
+
+  .input-base {
+    @apply w-full rounded-lg border border-surface-border bg-white px-3 py-2 text-sm text-ink-900 placeholder:text-ink-300 focus-ring focus:border-brand-500;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
