@@ -17,6 +17,7 @@ import { Expenses } from '../../pages/Expenses'
 import { Reports } from '../../pages/Reports'
 import { Staff } from '../../pages/Staff'
 import { SettingsPage } from '../../pages/Settings'
+import { InstallPWA } from '../ui/InstallPWA'
 
 export function AppShell() {
   const { page } = useApp()
@@ -64,6 +65,7 @@ export function AppShell() {
       <Sidebar collapsed={collapsed} onToggle={() => setCollapsed((v) => !v)} />
       <div className="flex min-w-0 flex-1 flex-col">
         <Topbar />
+        <InstallPWA />
         <main className="scroll-thin flex-1 overflow-y-auto px-6 py-6">
           <div key={page} className="animate-fadeIn mx-auto w-full max-w-[1400px]">
             {renderPage()}

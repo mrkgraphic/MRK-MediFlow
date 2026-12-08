@@ -13,8 +13,10 @@
   to server-side generation later)
 - **Phase 5 — Accounts & reporting:** cash/UPI/card/credit, ledger, expenses,
   reports & exports. ✅ (server PDF/CSV later)
-- **Phase 6 — Offline PWA & sync:** service worker, IndexedDB, sync queue, conflict
-  management. ⬜ (UI + local queue simulation done; full PWA next)
+- **Phase 6 — Offline PWA & sync:** service worker + app-shell caching, web app
+  manifest, install prompt, real online/offline detection, local sync queue
+  simulation. ✅ front-end PWA (IndexedDB persistence + Laravel sync API still
+  pending the backend)
 - **Phase 7 — Compliance & hardening:** regulatory workflows, audit logs, backups,
   security review. ⬜
 - **Phase 8 — Pilot deployment:** real pharmacy, staff training, outage tests. ⬜
@@ -22,4 +24,5 @@
 ## Known limitations (this delivery)
 - Data persists to `localStorage` (no server yet). Swappable for the Laravel API.
 - Receipt/PDF and CSV export are simulated (toast) pending server generation.
-- PWA manifest/service-worker installation is not yet registered.
+- The service worker registers in production builds only (`npm run build && npm run preview`); dev mode skips it so Vite HMR is not disrupted.
+- The offline transaction queue is a local simulation; IndexedDB persistence and the Laravel sync API arrive with the backend.

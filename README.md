@@ -30,6 +30,8 @@ A fully functional **React + TypeScript + Vite + Tailwind CSS** application shel
   Staff & Permissions, Settings** — consistent, functional modules.
 - **Offline / online sync** — toggle connectivity, queue pending transactions,
   run sync and see history.
+- **Installable PWA** — web app manifest, app-shell service worker, install
+  prompt and real online/offline detection.
 
 ## Design system
 

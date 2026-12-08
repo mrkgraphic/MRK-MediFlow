@@ -143,6 +143,22 @@ export function AppProvider({ children }: { children: ReactNode }) {
     }
   }, [state])
 
+  // Reflect real browser connectivity (online/offline) in the indicator.
+  // The top-bar manual toggle still works; real network events override it.
+  useEffect(() => {
+    const update = () => {
+      const online = typeof navigator !== 'undefined' ? navigator.onLine : true
+      setState((s) => ({ ...s, settings: { ...s.settings, online } }))
+    }
+    update()
+    window.addEventListener('online', update)
+    window.addEventListener('offline', update)
+    return () => {
+      window.removeEventListener('online', update)
+      window.removeEventListener('offline', update)
+    }
+  }, [])
+
   const pendingSyncCount = useMemo(() => {
     const sales = state.sales.filter((s) => s.syncStatus !== 'synced').length
     const pur = state.purchases.filter((p) => p.syncStatus !== 'synced').length
